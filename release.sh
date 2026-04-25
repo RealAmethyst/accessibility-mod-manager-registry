@@ -44,11 +44,13 @@ openssl dgst -sha256 -sigopt rsa_padding_mode:pss -sign "$KEY" -out "$TMP" plugi
 base64 -w 0 "$TMP" > plugin-registry.json.sig
 echo "  → plugin-registry.json.sig ($(wc -c < plugin-registry.json.sig) bytes)"
 
-# Verify before committing/releasing
+# Verify before committing/releasing.
+# Use the raw signature in $TMP directly, NOT process substitution from the .sig file —
+# Git Bash's <(...) creates /proc/<pid>/fd/<n> paths that native Windows openssl can't read.
 echo ""
 echo "Verifying signature with the public key..."
 openssl dgst -sha256 -sigopt rsa_padding_mode:pss -verify "$PUBKEY" \
-    -signature <(base64 -d plugin-registry.json.sig) plugin-registry.json
+    -signature "$TMP" plugin-registry.json
 # If openssl prints "Verified OK" then we're good.
 
 # Commit & tag
