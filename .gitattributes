@@ -1,0 +1,9 @@
+# Keep shell scripts as LF on all platforms — Windows CRLF breaks them on bash.
+*.sh text eol=lf
+
+# JSON: LF for consistent diffs and reproducible signatures.
+# (The signature is over the exact byte sequence; line ending changes invalidate it.)
+*.json text eol=lf
+
+# Markdown can be either; default is fine.
+*.md text

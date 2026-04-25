@@ -1,0 +1,18 @@
+# Anything matching common cryptographic key extensions — defense in depth.
+# Private keys MUST live outside this repo, never inside it.
+*.pem
+*.key
+*.p12
+*.pfx
+!plugin-registry.json.sig
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temp
+*~
+*.swp
+.idea/
+.vscode/
