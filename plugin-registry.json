@@ -1,14 +1,14 @@
 {
-  "registryVersion": "1",
-  "updatedAt": "2026-04-25T16:30:00Z",
+  "registryVersion": "2",
+  "updatedAt": "2026-07-24T18:00:00Z",
   "plugins": [
     {
       "id": "amethyst",
       "name": "Amethyst's Accessibility Mods",
       "author": "Amethyst",
       "description": "This is Amethyst's accessibility mods, ranging from RPGs to card games. He is an accessibility designer who's open to everything and loves a good challenge. Here you will find high quality mods that push accessible gaming forward.",
-      "repoIndexUrl": "https://raw.githubusercontent.com/RealAmethyst/amethyst-accessibility-mods/main/index.json",
-      "website": "https://github.com/RealAmethyst/amethyst-accessibility-mods",
+      "repoIndexUrl": "https://accessibilitymods.com/registry/plugins/amethyst/index.json",
+      "website": "https://accessibilitymods.com",
       "isBuiltIn": true,
       "links": {},
       "metadata": {}
